@@ -16,11 +16,11 @@
 
 ## 👩‍💻 About me
 
-I'm a **penetration tester** who moved into offensive security from a non-traditional background. I love the puzzle side of security — understanding how systems *really* work, finding the cracks, and helping teams close them before someone with worse intentions does.
+I'm a **penetration tester** who moved into offensive security from a non-traditional background. I enjoy the puzzle side of security: figuring out how systems *really* work, finding the weak spots, and helping teams fix them before someone with worse intentions gets there first.
 
 - 🔭 Currently focused on **web application, Active Directory and network penetration testing**
 - 🌩️ Expanding into **multi-cloud red teaming** and **DevSecOps**
-- 📚 Constant learner — chipping away at Hack The Box Academy, TryHackMe, and home-lab projects
+- 📚 Always learning, chipping away at Hack The Box Academy, TryHackMe, and home-lab projects
 - 💬 Ask me about **ethical hacking, AD attacks, and breaking into cybersecurity from a career switch**
 
 ---
@@ -34,7 +34,7 @@ I'm a **penetration tester** who moved into offensive security from a non-tradit
 │  • Network penetration testing & enumeration                  │
 │  • Wi-Fi / wireless security assessments                      │
 │  • Multi-cloud red teaming (AWS · Azure · GCP)                │
-│  • DevSecOps — shifting security left in the pipeline         │
+│  • DevSecOps: shifting security left in the pipeline         │
 └───────────────────────────────────────────────────────────────┘
 ```
 
@@ -44,8 +44,8 @@ I'm a **penetration tester** who moved into offensive security from a non-tradit
 
 | Certification | Issuer | Year |
 |---|---|---|
-| **CPTS** — Certified Penetration Testing Specialist | Hack The Box | 2025 |
-| **MCRTA** — Multi-Cloud Red Teaming Analyst | CyberWarfare Labs | 2025 |
+| **CPTS** (Certified Penetration Testing Specialist) | Hack The Box | 2025 |
+| **MCRTA** (Multi-Cloud Red Teaming Analyst) | CyberWarfare Labs | 2025 |
 | **DevSecOps** Certificate | TryHackMe | 2025 |
 | **GitHub Foundations** | GitHub | 2025 |
 
@@ -92,15 +92,5 @@ I'm a **penetration tester** who moved into offensive security from a non-tradit
 ![Magda's GitHub stats](https://github-readme-stats.vercel.app/api?username=MagdaL44&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=MagdaL44&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-*"The quieter you become, the more you are able to hear."* 🐉
-
-⚡ Always learning · Always testing
 
 </div>
