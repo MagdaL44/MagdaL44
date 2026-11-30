@@ -16,13 +16,12 @@
 
 ## 👩‍💻 About me
 
-I'm a **penetration tester based in Skåne, Sweden**, who moved into offensive security from a non-traditional background. I love the puzzle side of security — understanding how systems *really* work, finding the cracks, and helping teams close them before someone with worse intentions does.
+I'm a **penetration tester** who moved into offensive security from a non-traditional background. I love the puzzle side of security — understanding how systems *really* work, finding the cracks, and helping teams close them before someone with worse intentions does.
 
 - 🔭 Currently focused on **web application, Active Directory and network penetration testing**
 - 🌩️ Expanding into **multi-cloud red teaming** and **DevSecOps**
 - 📚 Constant learner — chipping away at Hack The Box Academy, TryHackMe, and home-lab projects
 - 💬 Ask me about **ethical hacking, AD attacks, and breaking into cybersecurity from a career switch**
-- 🌍 Based in Helsingborg / Malmö, Sweden
 
 ---
 
