@@ -7,7 +7,7 @@
 *Offensive security across web apps, Active Directory, networks and cloud.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Magdalena%20Glinkowska-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/magdalena-glinkowska-1622a928a/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-MagdaLena-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/MagdaLena)
 [![GitHub](https://img.shields.io/badge/GitHub-MagdaL44-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MagdaL44)
 
 </div>
