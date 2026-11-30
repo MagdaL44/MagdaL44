@@ -8,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Magdalena%20Glinkowska-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/magdalena-glinkowska-1622a928a/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-MagdaLena-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/MagdaLena)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-MagdaLena19-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-MagdaL44-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MagdaL44)
 
 </div>
