@@ -4,7 +4,7 @@
 
 ### 🛡️ Penetration Tester · IT-Security Specialist
 
-*Breaking things on purpose so the bad guys can't — web apps, Active Directory, networks and cloud.*
+*Offensive security across web apps, Active Directory, networks and cloud.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Magdalena%20Glinkowska-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/magdalena-glinkowska-1622a928a/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
