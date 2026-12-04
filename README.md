@@ -35,7 +35,7 @@ I'm a **penetration tester** who moved into offensive security from a non-tradit
 │  • Network penetration testing & enumeration                  │
 │  • Wi-Fi / wireless security assessments                      │
 │  • Multi-cloud red teaming (AWS · Azure · GCP)                │
-│  • DevSecOps: shifting security left in the pipeline         │
+│  • DevSecOps: shifting security left in the pipeline          │
 └───────────────────────────────────────────────────────────────┘
 ```
 
